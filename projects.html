@@ -175,6 +175,32 @@
 
 <div class="projects-grid">
 
+
+
+<!-- ADAS Lane Keeping + Cruise Control -->
+<div class="card" data-category="automotive controls simulation" id="adas-lane-keeping">
+    <div class="card-top">
+        <div class="card-icon">🚗</div>
+        <div class="card-meta">
+            <span class="card-date">2026</span>
+            <span class="card-tag tag-automotive">Automotive · Controls</span>
+        </div>
+    </div>
+    <h3>Advanced Driver Assistance Systems · Course Project</h3>
+    <h2>ADAS Lane Keeping &amp; Cruise Control on a Coupled Nonlinear Vehicle Model</h2>
+    <p>MATLAB simulation of a car driving a 900 m road with clothoid bends, curvature reversal and a grade ramp, with look-ahead lane keeping and a feedback-linearised speed controller.</p>
+    <ul class="card-bullets">
+        <li>Built a 7-state coupled plant with atan2 slip angles, wheel-torque lag and an exact 3×3 acceleration solve, integrated with RK4 at 5 ms</li>
+        <li>Lateral law with look-ahead steering and an exact circular-road feed-forward; stability checked by eigenvalues over 15–35 m/s</li>
+        <li>Longitudinal PI with feedback linearisation through the actuator lag, triple-pole placement in closed form (kp = 0.556, ki = 0.103)</li>
+        <li>Errors measured geometrically from the road table; one group switch reruns any road, grade and set-speed case</li>
+    </ul>
+    <div class="card-footer">
+        <a class="btn btn-ghost" href="project-adas-lane-keeping.html">Details</a>
+        <a class="btn btn-primary" href="https://github.com/IITIANAyush/ADAS-Lane-Keeping-Cruise-Control">⇢ GitHub</a>
+    </div>
+</div>
+
 <!-- TR-9 Tiltrotor -->
 <div class="card" data-category="aerospace simulation research" id="tiltrotor-tr9">
     <div class="card-top">
